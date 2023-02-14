@@ -5,8 +5,12 @@
 
 # 프로젝트를 진행하면서 공부한 내용
 
+### [MinhoKK](https://github.com/MinhoKK)
+---
 [토큰 공부](https://gem-gerbera-37d.notion.site/77b31000b3ac48c0be050ec91bda8ad1)
 
 # 프로젝트를 진행하면서 이슈 해결 과정
 
-[@ch0ijihwan](https://github.com/ch0ijihwan) : [인증/인가 처리 없이 회원 게시글 작성 해결기](https://gabby-oval-183.notion.site/19eabba6ac3e45cf9e236ffa04bff610)
+### [@ch0ijihwan](https://github.com/ch0ijihwan) 
+---
+ [인증/인가 처리 없이 회원 게시글 작성 해결기](https://gabby-oval-183.notion.site/19eabba6ac3e45cf9e236ffa04bff610)
