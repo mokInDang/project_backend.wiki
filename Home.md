@@ -16,6 +16,8 @@
 
 [RESTful API 에 대해서](https://velog.io/@cjh8746/RESTful-API-%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C)
 
+[JPA 프록시](https://gabby-oval-183.notion.site/700be04fb68049f6bdc8e624fda842f1)
+
 ---
 
 
