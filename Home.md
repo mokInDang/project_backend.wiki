@@ -11,8 +11,11 @@
 ---
 
 ### [ch0ijihwan](https://github.com/ch0ijihwan) 의 문서 
-[스웨거 적용기](https://gabby-oval-183.notion.site/72ed3f4070f04c4f903c5049da791462)
-[RESTful API 에 대해서] (https://velog.io/@cjh8746/RESTful-API-%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C)
+
+[스웨거 적용기](https://velog.io/@cjh8746/%EC%8A%A4%EC%9B%A8%EA%B1%B0-%EC%A0%81%EC%9A%A9%EA%B8%B0)
+
+[RESTful API 에 대해서](https://velog.io/@cjh8746/RESTful-API-%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C)
+
 ---
 
 
