@@ -12,7 +12,7 @@
 
 ### [ch0ijihwan](https://github.com/ch0ijihwan) 의 문서 
 [스웨거 적용기](https://gabby-oval-183.notion.site/72ed3f4070f04c4f903c5049da791462)
-
+[RESTful API 에 대해서] (https://velog.io/@cjh8746/RESTful-API-%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C)
 ---
 
 
@@ -27,3 +27,11 @@
  [인증/인가 처리 없이 회원 게시글 작성 해결기](https://gabby-oval-183.notion.site/19eabba6ac3e45cf9e236ffa04bff610)
 
  [CD 적용 - S3, CodeDeploy 사용](https://gabby-oval-183.notion.site/github-action-3ce67bdabc004add966a5d20789ae47b)
+
+ [테스트 코드에서 LocalDate.now() 제어하기](https://velog.io/@cjh8746/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C%EC%97%90%EC%84%9C-LocalDate.now-%EC%A0%9C%EC%96%B4%ED%95%98%EA%B8%B0)
+
+
+
+
+
+
