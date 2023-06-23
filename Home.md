@@ -18,6 +18,8 @@
 
 [JPA 프록시](https://gabby-oval-183.notion.site/700be04fb68049f6bdc8e624fda842f1)
 
+[댓글 및 대댓글 구현기](https://velog.io/@cjh8746/%EB%8C%93%EA%B8%80-%EB%B0%8F-%EB%8C%80%EB%8C%93%EA%B8%80-%EA%B5%AC%ED%98%84%EA%B8%B0)
+
 ---
 
 
