@@ -22,6 +22,7 @@
 - [참여하기 API 구현 중 발생한 동시성 이슈](https://velog.io/@cjh8746/%ED%99%9C%EB%8F%99-%EC%B0%B8%EC%97%AC%ED%95%98%EA%B8%B0-api-%EA%B5%AC%ED%98%84%EA%B8%B0-with-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%9D%B4%EC%8A%88)
 
 - [데드락 발생 이슈](https://velog.io/@cjh8746/%ED%94%8C%EB%A1%9C%EA%B9%85-%ED%99%9C%EB%8F%99-%EC%B0%B8%EC%97%AC%ED%95%98%EA%B8%B0-api-%EA%B5%AC%ED%98%84%EA%B8%B0-with-%EB%8D%B0%EB%93%9C%EB%9D%BD-2%ED%83%84)
+- [댓글 서비스 구조 리팩토링](https://velog.io/@cjh8746/%EB%8C%93%EA%B8%80-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B5%AC%EC%A1%B0-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81)
 
 
 ---
