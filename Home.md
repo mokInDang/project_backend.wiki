@@ -8,7 +8,7 @@
 
 - [효율적인 팀업을 위한 API 문서를 자동화하는 스웨거 적용기](https://velog.io/@cjh8746/%EC%8A%A4%EC%9B%A8%EA%B1%B0-%EC%A0%81%EC%9A%A9%EA%B8%B0)
 
-- [팀업을 위한 RESTful API 공부](https://velog.io/@cjh8746/RESTful-API-%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C)
+- [팀업을 위한 RESTful API 공부 및 적용](https://velog.io/@cjh8746/RESTful-API-%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C)
 
 - [지연로딩 적용하는 과정에서 발생한 프록시 객체 생성 문제 해결기](https://velog.io/@cjh8746/JPA-%ED%94%84%EB%A1%9D%EC%8B%9C)
 
