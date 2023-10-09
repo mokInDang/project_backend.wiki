@@ -27,15 +27,6 @@
 
 
 
----
-
-### [MinhoKK](https://github.com/MinhoKK) 의 문서
-- [토큰 공부](https://gem-gerbera-37d.notion.site/77b31000b3ac48c0be050ec91bda8ad1)
-
----
-
-
-
 
 
 
